@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0007-reverse-integer) |
 | [0231-power-of-two](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0231-power-of-two) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0836-rectangle-overlap](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0836-rectangle-overlap) |
 | [0970-powerful-integers](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0970-powerful-integers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0231-power-of-two](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0389-find-the-difference) |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/3674-minimum-operations-to-equalize-array) |
 ## Brainteaser
 |  |
@@ -265,4 +267,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0155-min-stack) |
+## Primality Test
+|  |
+| ------- |
+| [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Raghav-Kushwaha/DSA-LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 <!---LeetCode Topics End-->
